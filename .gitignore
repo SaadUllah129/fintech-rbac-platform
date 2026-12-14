@@ -1,15 +1,19 @@
-# Java / Spring Boot
-backend/target/
+# Environment files (Keep .env.example!)
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Backend
+Backend/target/
 .classpath
 .project
 .settings/
 
 # Frontend
-frontend/node_modules/
-frontend/dist/
-frontend/build/
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
 
-# Environment & OS
-.env
+# OS
 .DS_Store
-
