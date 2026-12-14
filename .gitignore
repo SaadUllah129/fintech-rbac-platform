@@ -1,0 +1,15 @@
+# Java / Spring Boot
+backend/target/
+.classpath
+.project
+.settings/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Environment & OS
+.env
+.DS_Store
+
