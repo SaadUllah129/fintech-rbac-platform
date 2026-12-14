@@ -61,8 +61,7 @@ public class SecurityConfig {
 				.sessionManagement(sess -> sess.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
 				.authenticationProvider(authenticationProvideder())
 				.addFilterBefore(new JwtAuthenticationFilter(jwtUtil, userDetailsService),
-				UsernamePasswordAuthenticationFilter.class)
-				.exceptionHandling(null).build();
+				UsernamePasswordAuthenticationFilter.class).build();
 	}
 
 }
